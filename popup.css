@@ -110,7 +110,7 @@ select {
 
 input[type="text"]:focus,
 select:focus {
-  outline: none;
+  outline: 2px solid transparent;
   border-color: var(--action);
 }
 
@@ -125,7 +125,7 @@ button {
 }
 
 button:active {
-  transform: scale(0.95);
+  opacity: 0.8;
 }
 
 button:focus-visible,

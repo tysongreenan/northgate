@@ -33,7 +33,7 @@
       shadow.innerHTML =
         '<style>' +
         ':host{all:initial}' +
-        '.bar{position:fixed;top:0;left:0;right:0;z-index:2147483646;display:flex;align-items:center;gap:12px;height:48px;box-sizing:border-box;padding:0 24px;background:#1d1d1f;color:#fff;font:12px/1.3 system-ui,-apple-system,BlinkMacSystemFont,sans-serif}' +
+        '.bar{position:fixed;top:0;left:0;right:0;z-index:2147483646;display:flex;align-items:center;gap:12px;min-height:48px;box-sizing:border-box;padding:8px 24px;background:#1d1d1f;color:#fff;font:12px/1.3 system-ui,-apple-system,BlinkMacSystemFont,sans-serif}' +
         '.name{font-weight:600;letter-spacing:-.02em}' +
         '.status{font-weight:500}' +
         '.detail{color:#a1a1a6}' +
